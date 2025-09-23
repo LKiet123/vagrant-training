@@ -1,0 +1,9 @@
+.git
+.gitignore
+README.md
+LICENSE
+*.md
+*.txt
+cookie.txt
+init.sql
+database/
